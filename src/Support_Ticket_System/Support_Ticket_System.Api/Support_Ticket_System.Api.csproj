@@ -10,4 +10,9 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Support_Ticket_System.Application\Support_Ticket_System.Application.csproj" />
+    <ProjectReference Include="..\Support_Ticket_System.Infrastructure\Support_Ticket_System.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>
